@@ -65,17 +65,6 @@ Visit http://localhost:3000 and create your account!
 - **UI**: React 19, Tailwind CSS, shadcn/ui
 - **API**: TMDB (The Movie Database)
 
-## 📸 Screenshots
-
-### Home Page
-Browse 100+ movies with real posters and ratings
-
-### Recommendations Page
-Get personalized movie suggestions based on your ratings
-
-### Profile Page
-View your rating history and statistics
-
 ## 🎯 How It Works
 
 ### 1. Sign Up
